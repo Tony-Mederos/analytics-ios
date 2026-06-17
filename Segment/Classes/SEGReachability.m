@@ -23,7 +23,8 @@
 
 #import <sys/socket.h>
 #import <netinet/in.h>
-#import <netinet6/in6.h>
+// netinet6/in6.h became a private header in the iOS 26 SDK; <netinet/in.h>
+// already imports it transitively, so the explicit import is redundant.
 #import <arpa/inet.h>
 #import <ifaddrs.h>
 #import <netdb.h>
